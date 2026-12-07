@@ -310,7 +310,7 @@ dependencies = [
 
 [[package]]
 name = "navmap-pathfinder"
-version = "1.0.14"
+version = "1.0.14-SS220.1.0"
 dependencies = [
  "meowtonin",
  "rustc-hash",
