@@ -1,6 +1,6 @@
 # navmap-pathfinder
 
-Rust DLL for `/tg/station` navmap pathfinding.
+Rust DLL for `/ss220club/BandaStation` navmap pathfinding.
 
 The search algorithm intentionally uses an incremental A* implementation. Each
 `start` or `resume` call works for approximately five milliseconds and then returns so we don't take too long on a run and yield to other procs.
@@ -104,3 +104,7 @@ After a successful `master` build, the release workflow reads the package versio
 GitHub release using the artifacts from that exact build. Bump `package.version` to publish
 a new version; versions with a prerelease suffix (for example, `0.2.0-beta.1`) are published
 as GitHub prereleases.
+
+## License
+
+The project is licensed under the [GNU AFFERO GENERAL PUBLIC LICENSE](https://github.com/ss220club/navmap-pathfinder/blob/master/LICENSE). Code for the ss220club modifications falls under the same license.
